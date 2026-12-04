@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marveldle — Trouve le personnage du jour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='marveldle/marveldle.css') }}">
+</head>
+<body>
+  <main class="app">
+    <h1 class="logo">
+      <img src="{{ url_for('static', filename='marveldle/LogoMarveldle.png') }}" alt="Marveldle">
+    </h1>
+
+    <div class="title-box" id="intro-text">Trouve le personnage du jour !</div>
+
+    <form class="guess-form" id="guess-form" autocomplete="off">
+      <div class="input-wrap">
+        <input type="text" id="guess-input" placeholder="Tape le nom d’un personnage ..." aria-label="Nom du personnage">
+        <ul class="suggestions" id="suggestions" role="listbox"></ul>
+      </div>
+      <button type="submit" class="submit-btn" aria-label="Valider"></button>
+    </form>
+
+    <section class="board-panel">
+      <div class="panel-top">
+        <span><b id="tries">0</b> essai(s) — <span id="mode-label">mode Classique</span></span>
+        <nav class="modes">
+          <button class="mode active" data-mode="daily">Classique</button>
+          <button class="mode" data-mode="endless">Infini</button>
+        </nav>
+      </div>
+
+      <div class="board hidden" id="board">
+        <div class="board-head">
+          <div>Personnage</div>
+          <div>Genre</div>
+          <div>Espèce</div>
+          <div>Affiliation</div>
+          <div>Origine des pouvoirs</div>
+          <div>Alignement</div>
+          <div>Lieu</div>
+          <div>1ère apparition</div>
+        </div>
+        <div id="rows"></div>
+      </div>
+
+      <div class="win hidden" id="win">
+        <h2>BRAVO !</h2>
+        <p>Tu as trouvé <b id="win-name"></b> en <b id="win-tries"></b> essai(s).</p>
+        <button class="btn" id="btn-replay">Rejouer (mode Infini)</button>
+      </div>
+
+      <div class="legend">
+        <h3>Indicateurs de couleur</h3>
+        <div class="legend-items">
+          <div><span class="sq correct"></span>Correct</div>
+          <div><span class="sq partial"></span>Partiel</div>
+          <div><span class="sq wrong"></span>Incorrect</div>
+          <div><span class="sq wrong arrow up"></span>Plus récent</div>
+          <div><span class="sq wrong arrow down"></span>Plus ancien</div>
+        </div>
+      </div>
+
+      <p class="yesterday">Le personnage d'hier était <span id="yesterday"></span></p>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='marveldle/marveldle.js') }}"></script>
+</body>
+</html>
