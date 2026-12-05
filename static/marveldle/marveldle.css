@@ -210,8 +210,12 @@ body {
   display: flex; align-items: center; justify-content: center;
   font-family: var(--marvel); font-size: 1.8rem; letter-spacing: 1px;
   color: #fff; text-shadow: 3px 3px 0 #000;
+  background: linear-gradient(135deg, #5a1616, #000);
+  overflow: hidden;
 }
-.cell.portrait .avatar { padding-bottom: 14px; }
+/* Image du personnage : remplit le carré, cadrée sur le visage */
+.avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
+.suggestions .avatar { border-radius: 4px; border: 2px solid #000; }
 .row:first-child .cell.portrait { box-shadow: 4px 4px 0 #000, 0 0 16px rgba(255, 204, 51, .55); }
 
 @keyframes flip {
@@ -272,7 +276,7 @@ body {
 .sq.arrow.up::before { clip-path: polygon(50% 0, 100% 45%, 75% 45%, 75% 100%, 25% 100%, 25% 45%, 0 45%); }
 .sq.arrow.down::before { clip-path: polygon(25% 0, 75% 0, 75% 55%, 100% 55%, 50% 100%, 0 55%, 25% 55%); }
 
-.yesterday {
+.yesterday, .countdown {
   font-family: var(--marvel); font-size: 1.25rem; letter-spacing: 1px;
   background: rgba(18, 18, 22, .88);
   padding: 6px 20px;
@@ -280,6 +284,15 @@ body {
   box-shadow: 0 6px 18px rgba(0,0,0,.5);
 }
 .yesterday span { color: #ffcc33; }
+.yesterday { margin-top: -12px; }
+
+/* Compte à rebours jusqu'au prochain personnage */
+.countdown { border: 2px solid #e62429; }
+.countdown span {
+  color: #ffcc33;
+  font-variant-numeric: tabular-nums; /* les chiffres ne "sautent" pas */
+  display: inline-block; min-width: 5.2em; text-align: center;
+}
 
 .hidden { display: none !important; }
 

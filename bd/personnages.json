@@ -1,0 +1,4581 @@
+[
+  {
+    "id": 1,
+    "name": "A-Bomb",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers",
+      "Famille Hulk"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 100,
+    "year": 2008,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/1-a-bomb.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/1-a-bomb.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Abomination",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 80,
+    "year": 1967,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/4-abomination.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/4-abomination.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Abraxas",
+    "gender": "Masculin",
+    "species": "Entité cosmique",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 63,
+    "year": 2001,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/5-abraxas.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/5-abraxas.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Absorbing Man",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Maîtres du Mal"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 80,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/6-absorbing-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/6-absorbing-man.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Agent Bob",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "A.I.M."
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 8,
+    "year": 2007,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/10-agent-bob.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/10-agent-bob.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Air-Walker",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blanc"
+    ],
+    "strength": 85,
+    "year": 1972,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/12-air-walker.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/12-air-walker.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Ajax",
+    "gender": "Masculin",
+    "species": "Machine",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 48,
+    "year": 1998,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/13-ajax.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/13-ajax.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Angel",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Men",
+      "Club des Damnés"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 13,
+    "year": 1969,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/24-angel.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/24-angel.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Angel Salvadore",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 2001,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/26-angel-salvadore.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/26-angel-salvadore.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Annihilus",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 80,
+    "year": 1968,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/29-annihilus.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/29-annihilus.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Ant-Man",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 18,
+    "year": 1962,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/30-ant-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/30-ant-man.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Ant-Man II",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 18,
+    "year": 1979,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/31-ant-man-ii.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/31-ant-man-ii.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Apocalypse",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 100,
+    "year": 1986,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/35-apocalypse.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/35-apocalypse.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Arachne",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 48,
+    "year": 1984,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/39-arachne.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/39-arachne.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Archangel",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men",
+      "X-Force",
+      "Club des Damnés"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 13,
+    "year": 1963,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/40-archangel.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/40-archangel.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Arclight",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Violet"
+    ],
+    "strength": 63,
+    "year": 1986,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/41-arclight.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/41-arclight.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Ares",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 82,
+    "year": 1966,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/43-ares.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/43-ares.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Ariel",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Rose"
+    ],
+    "strength": 10,
+    "year": 1987,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/44-ariel.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/44-ariel.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Armor",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 63,
+    "year": 2004,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/45-armor.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/45-armor.jpg"
+  },
+  {
+    "id": 56,
+    "name": "Aurora",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "Alpha Flight"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 1979,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/56-aurora.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/56-aurora.jpg"
+  },
+  {
+    "id": 57,
+    "name": "Azazel",
+    "gender": "Masculin",
+    "species": "Démon",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 11,
+    "year": 2003,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/57-azazel.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/57-azazel.jpg"
+  },
+  {
+    "id": 61,
+    "name": "Banshee",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond vénitien"
+    ],
+    "strength": 10,
+    "year": 1967,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/61-banshee.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/61-banshee.jpg"
+  },
+  {
+    "id": 62,
+    "name": "Bantam",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 53,
+    "year": 2006,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/62-bantam.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/62-bantam.jpg"
+  },
+  {
+    "id": 72,
+    "name": "Battlestar",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 53,
+    "year": 1986,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/72-battlestar.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/72-battlestar.jpg"
+  },
+  {
+    "id": 75,
+    "name": "Beast",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Bleu"
+    ],
+    "strength": 48,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/75-beast.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/75-beast.jpg"
+  },
+  {
+    "id": 79,
+    "name": "Beta Ray Bill",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 80,
+    "year": 1983,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/79-beta-ray-bill.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/79-beta-ray-bill.jpg"
+  },
+  {
+    "id": 80,
+    "name": "Beyonder",
+    "gender": "Masculin",
+    "species": "Dieu",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Aucun"
+    ],
+    "strength": 100,
+    "year": 1984,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/80-beyonder.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/80-beyonder.jpg"
+  },
+  {
+    "id": 83,
+    "name": "Big Man",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 12,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/83-big-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/83-big-man.jpg"
+  },
+  {
+    "id": 92,
+    "name": "Bishop",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 14,
+    "year": 1991,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/92-bishop.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/92-bishop.jpg"
+  },
+  {
+    "id": 96,
+    "name": "Black Bolt",
+    "gender": "Masculin",
+    "species": "Inhumain",
+    "affiliation": [
+      "Inhumains"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 67,
+    "year": 1965,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/96-black-bolt.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/96-black-bolt.jpg"
+  },
+  {
+    "id": 99,
+    "name": "Black Cat",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 16,
+    "year": 1979,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/99-black-cat.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/99-black-cat.jpg"
+  },
+  {
+    "id": 102,
+    "name": "Black Knight III",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 10,
+    "year": 1967,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/102-black-knight-iii.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/102-black-knight-iii.jpg"
+  },
+  {
+    "id": 106,
+    "name": "Black Panther",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 16,
+    "year": 1966,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/106-black-panther.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/106-black-panther.jpg"
+  },
+  {
+    "id": 107,
+    "name": "Black Widow",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Auburn"
+    ],
+    "strength": 13,
+    "year": 1964,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/107-black-widow.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/107-black-widow.jpg"
+  },
+  {
+    "id": 109,
+    "name": "Blackout",
+    "gender": "Masculin",
+    "species": "Démon",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blanc"
+    ],
+    "strength": 32,
+    "year": 1990,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/109-blackout.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/109-blackout.jpg"
+  },
+  {
+    "id": 110,
+    "name": "Blackwing",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 1975,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/110-blackwing.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/110-blackwing.jpg"
+  },
+  {
+    "id": 112,
+    "name": "Blade",
+    "gender": "Masculin",
+    "species": "Vampire",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 28,
+    "year": 1973,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/112-blade.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/112-blade.jpg"
+  },
+  {
+    "id": 114,
+    "name": "Bling!",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Aucun"
+    ],
+    "strength": 14,
+    "year": 2005,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/114-bling!.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/114-bling!.jpg"
+  },
+  {
+    "id": 115,
+    "name": "Blink",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "Nouveaux Mutants"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Magenta"
+    ],
+    "strength": 8,
+    "year": 1994,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/115-blink.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/115-blink.jpg"
+  },
+  {
+    "id": 118,
+    "name": "Blizzard II",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 10,
+    "year": 1987,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/118-blizzard-ii.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/118-blizzard-ii.jpg"
+  },
+  {
+    "id": 119,
+    "name": "Blob",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 83,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/119-blob.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/119-blob.jpg"
+  },
+  {
+    "id": 141,
+    "name": "Bullseye",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 11,
+    "year": 1976,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/141-bullseye.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/141-bullseye.jpg"
+  },
+  {
+    "id": 145,
+    "name": "Cable",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Force"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blanc"
+    ],
+    "strength": 48,
+    "year": 1990,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/145-cable.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/145-cable.jpg"
+  },
+  {
+    "id": 146,
+    "name": "Callisto",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Morlocks",
+      "Excalibur"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 53,
+    "year": 1983,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/146-callisto.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/146-callisto.jpg"
+  },
+  {
+    "id": 148,
+    "name": "Cannonball",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 28,
+    "year": 1982,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/148-cannonball.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/148-cannonball.jpg"
+  },
+  {
+    "id": 149,
+    "name": "Captain America",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 19,
+    "year": 1941,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/149-captain-america.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/149-captain-america.jpg"
+  },
+  {
+    "id": 151,
+    "name": "Captain Britain",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 77,
+    "year": 1976,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/151-captain-britain.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/151-captain-britain.jpg"
+  },
+  {
+    "id": 157,
+    "name": "Captain Marvel",
+    "gender": "Féminin",
+    "species": "Hybride",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 88,
+    "year": 1968,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/157-captain-marvel.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/157-captain-marvel.jpg"
+  },
+  {
+    "id": 162,
+    "name": "Carnage",
+    "gender": "Masculin",
+    "species": "Symbiote",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 63,
+    "year": 1991,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/162-carnage.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/162-carnage.jpg"
+  },
+  {
+    "id": 167,
+    "name": "Century",
+    "gender": "Masculin",
+    "species": "Alien",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blanc"
+    ],
+    "strength": 80,
+    "year": 1994,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/167-century.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/167-century.jpg"
+  },
+  {
+    "id": 169,
+    "name": "Chamber",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 10,
+    "year": 1994,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/169-chamber.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/169-chamber.jpg"
+  },
+  {
+    "id": 171,
+    "name": "Changeling",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 1967,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/171-changeling.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/171-changeling.jpg"
+  },
+  {
+    "id": 180,
+    "name": "Cloak",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 1982,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/180-cloak.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/180-cloak.jpg"
+  },
+  {
+    "id": 185,
+    "name": "Colossus",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 83,
+    "year": 1975,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/185-colossus.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/185-colossus.jpg"
+  },
+  {
+    "id": 186,
+    "name": "Copycat",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Force",
+      "Nouveaux Mutants",
+      "Arme X"
+    ],
+    "alignment": "Neutre",
+    "hair": [
+      "Blanc"
+    ],
+    "strength": 10,
+    "year": 1991,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/186-copycat.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/186-copycat.jpg"
+  },
+  {
+    "id": 188,
+    "name": "Cottonmouth",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 1985,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/188-cottonmouth.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/188-cottonmouth.jpg"
+  },
+  {
+    "id": 191,
+    "name": "Crystal",
+    "gender": "Féminin",
+    "species": "Inhumain",
+    "affiliation": [
+      "Inhumains"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 16,
+    "year": 1965,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/191-crystal.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/191-crystal.jpg"
+  },
+  {
+    "id": 196,
+    "name": "Cyclops",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 10,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/196-cyclops.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/196-cyclops.jpg"
+  },
+  {
+    "id": 198,
+    "name": "Dagger",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Avengers",
+      "Défenseurs"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 10,
+    "year": 1982,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/198-dagger.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/198-dagger.jpg"
+  },
+  {
+    "id": 201,
+    "name": "Daredevil",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 13,
+    "year": 1964,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/201-daredevil.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/201-daredevil.jpg"
+  },
+  {
+    "id": 202,
+    "name": "Darkhawk",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 32,
+    "year": 1991,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/202-darkhawk.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/202-darkhawk.jpg"
+  },
+  {
+    "id": 206,
+    "name": "Darkstar",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 8,
+    "year": 1976,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/206-darkstar.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/206-darkstar.jpg"
+  },
+  {
+    "id": 211,
+    "name": "Dazzler",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 10,
+    "year": 1980,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/211-dazzler.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/211-dazzler.jpg"
+  },
+  {
+    "id": 213,
+    "name": "Deadpool",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Thunderbolts"
+    ],
+    "alignment": "Neutre",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 32,
+    "year": 1991,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/213-deadpool.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/213-deadpool.jpg"
+  },
+  {
+    "id": 215,
+    "name": "Deathlok",
+    "gender": "Masculin",
+    "species": "Machine",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Gris"
+    ],
+    "strength": 32,
+    "year": 1974,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/215-deathlok.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/215-deathlok.jpg"
+  },
+  {
+    "id": 217,
+    "name": "Demogoblin",
+    "gender": "Masculin",
+    "species": "Démon",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 48,
+    "year": 1992,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/217-demogoblin.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/217-demogoblin.jpg"
+  },
+  {
+    "id": 218,
+    "name": "Destroyer",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Aucun"
+    ],
+    "strength": 95,
+    "year": 1965,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/218-destroyer.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/218-destroyer.jpg"
+  },
+  {
+    "id": 219,
+    "name": "Diamondback",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 16,
+    "year": 1972,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/219-diamondback.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/219-diamondback.jpg"
+  },
+  {
+    "id": 221,
+    "name": "Doc Samson",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Vert"
+    ],
+    "strength": 80,
+    "year": 1971,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/221-doc-samson.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/221-doc-samson.jpg"
+  },
+  {
+    "id": 222,
+    "name": "Doctor Doom",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 32,
+    "year": 1962,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/222-doctor-doom.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/222-doctor-doom.jpg"
+  },
+  {
+    "id": 225,
+    "name": "Doctor Octopus",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Thunderbolts"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 48,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/225-doctor-octopus.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/225-doctor-octopus.jpg"
+  },
+  {
+    "id": 226,
+    "name": "Doctor Strange",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers",
+      "Défenseurs"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/226-doctor-strange.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/226-doctor-strange.jpg"
+  },
+  {
+    "id": 227,
+    "name": "Domino",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 1992,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/227-domino.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/227-domino.jpg"
+  },
+  {
+    "id": 231,
+    "name": "Doppelganger",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 63,
+    "year": 1992,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/231-doppelganger.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/231-doppelganger.jpg"
+  },
+  {
+    "id": 232,
+    "name": "Dormammu",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 95,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/232-dormammu.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/232-dormammu.jpg"
+  },
+  {
+    "id": 234,
+    "name": "Drax the Destroyer",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Gardiens de la Galaxie"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 80,
+    "year": 1973,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/234-drax-the-destroyer.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/234-drax-the-destroyer.jpg"
+  },
+  {
+    "id": 237,
+    "name": "Electro",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Sinister Six"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Auburn"
+    ],
+    "strength": 10,
+    "year": 1964,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/237-electro.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/237-electro.jpg"
+  },
+  {
+    "id": 238,
+    "name": "Elektra",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "S.H.I.E.L.D."
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 11,
+    "year": 1981,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/238-elektra.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/238-elektra.jpg"
+  },
+  {
+    "id": 241,
+    "name": "Emma Frost",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Men",
+      "Club des Damnés"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 63,
+    "year": 1980,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/241-emma-frost.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/241-emma-frost.jpg"
+  },
+  {
+    "id": 247,
+    "name": "Evil Deadpool",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 32,
+    "year": 2011,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/247-evil-deadpool.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/247-evil-deadpool.jpg"
+  },
+  {
+    "id": 248,
+    "name": "Evilhawk",
+    "gender": "Masculin",
+    "species": "Alien",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 32,
+    "year": 1992,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/248-evilhawk.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/248-evilhawk.jpg"
+  },
+  {
+    "id": 249,
+    "name": "Exodus",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 81,
+    "year": 1993,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/249-exodus.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/249-exodus.jpg"
+  },
+  {
+    "id": 251,
+    "name": "Falcon",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers",
+      "S.H.I.E.L.D."
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 13,
+    "year": 1969,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/251-falcon.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/251-falcon.jpg"
+  },
+  {
+    "id": 256,
+    "name": "Fin Fang Foom",
+    "gender": "Masculin",
+    "species": "Alien",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 81,
+    "year": 1961,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/256-fin-fang-foom.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/256-fin-fang-foom.jpg"
+  },
+  {
+    "id": 259,
+    "name": "Firestar",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 8,
+    "year": 1985,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/259-firestar.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/259-firestar.jpg"
+  },
+  {
+    "id": 269,
+    "name": "Franklin Richards",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 80,
+    "year": 1968,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/269-franklin-richards.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/269-franklin-richards.jpg"
+  },
+  {
+    "id": 273,
+    "name": "Galactus",
+    "gender": "Masculin",
+    "species": "Entité cosmique",
+    "affiliation": [
+      "Hérauts de Galactus"
+    ],
+    "alignment": "Neutre",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 100,
+    "year": 1966,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/273-galactus.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/273-galactus.jpg"
+  },
+  {
+    "id": 274,
+    "name": "Gambit",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 10,
+    "year": 1990,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/274-gambit.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/274-gambit.jpg"
+  },
+  {
+    "id": 275,
+    "name": "Gamora",
+    "gender": "Féminin",
+    "species": "Alien",
+    "affiliation": [
+      "Gardiens de la Galaxie"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 85,
+    "year": 1975,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/275-gamora.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/275-gamora.jpg"
+  },
+  {
+    "id": 280,
+    "name": "Ghost Rider",
+    "gender": "Masculin",
+    "species": "Démon",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 55,
+    "year": 1972,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/280-ghost-rider.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/280-ghost-rider.jpg"
+  },
+  {
+    "id": 285,
+    "name": "Gladiator",
+    "gender": "Masculin",
+    "species": "Alien",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Neutre",
+    "hair": [
+      "Bleu"
+    ],
+    "strength": 100,
+    "year": 1977,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/285-gladiator.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/285-gladiator.jpg"
+  },
+  {
+    "id": 286,
+    "name": "Goblin Queen",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 10,
+    "year": 1983,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/286-goblin-queen.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/286-goblin-queen.jpg"
+  },
+  {
+    "id": 296,
+    "name": "Gravity",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 32,
+    "year": 2005,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/296-gravity.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/296-gravity.jpg"
+  },
+  {
+    "id": 299,
+    "name": "Green Goblin",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Auburn"
+    ],
+    "strength": 48,
+    "year": 1964,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/299-green-goblin.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/299-green-goblin.jpg"
+  },
+  {
+    "id": 303,
+    "name": "Groot",
+    "gender": "Masculin",
+    "species": "Alien",
+    "affiliation": [
+      "Gardiens de la Galaxie"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Aucun"
+    ],
+    "strength": 85,
+    "year": 1960,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/303-groot.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/303-groot.jpg"
+  },
+  {
+    "id": 311,
+    "name": "Havok",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 10,
+    "year": 1969,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/311-havok.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/311-havok.jpg"
+  },
+  {
+    "id": 313,
+    "name": "Hawkeye",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers",
+      "Thunderbolts"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 12,
+    "year": 1964,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/313-hawkeye.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/313-hawkeye.jpg"
+  },
+  {
+    "id": 314,
+    "name": "Hawkeye II",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 6,
+    "year": 2005,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/314-hawkeye-ii.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/314-hawkeye-ii.jpg"
+  },
+  {
+    "id": 321,
+    "name": "Hela",
+    "gender": "Féminin",
+    "species": "Dieu",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 100,
+    "year": 1964,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/321-hela.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/321-hela.jpg"
+  },
+  {
+    "id": 323,
+    "name": "Hellcat",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 11,
+    "year": 1976,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/323-hellcat.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/323-hellcat.jpg"
+  },
+  {
+    "id": 325,
+    "name": "Hercules",
+    "gender": "Masculin",
+    "species": "Dieu",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 100,
+    "year": 1965,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/325-hercules.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/325-hercules.jpg"
+  },
+  {
+    "id": 330,
+    "name": "Hope Summers",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 10,
+    "year": 2008,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/330-hope-summers.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/330-hope-summers.jpg"
+  },
+  {
+    "id": 332,
+    "name": "Hulk",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Défenseurs"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Vert"
+    ],
+    "strength": 100,
+    "year": 1962,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/332-hulk.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/332-hulk.jpg"
+  },
+  {
+    "id": 333,
+    "name": "Human Torch",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Fantastic Four"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 11,
+    "year": 1961,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/333-human-torch.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/333-human-torch.jpg"
+  },
+  {
+    "id": 335,
+    "name": "Husk",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 63,
+    "year": 1984,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/335-husk.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/335-husk.jpg"
+  },
+  {
+    "id": 337,
+    "name": "Hydro-Man",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Maîtres du Mal"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 13,
+    "year": 1981,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/337-hydro-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/337-hydro-man.jpg"
+  },
+  {
+    "id": 338,
+    "name": "Hyperion",
+    "gender": "Masculin",
+    "species": "Dieu",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 100,
+    "year": 1971,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/338-hyperion.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/338-hyperion.jpg"
+  },
+  {
+    "id": 339,
+    "name": "Iceman",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 32,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/339-iceman.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/339-iceman.jpg"
+  },
+  {
+    "id": 343,
+    "name": "Ink",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 28,
+    "year": 2008,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/343-ink.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/343-ink.jpg"
+  },
+  {
+    "id": 344,
+    "name": "Invisible Woman",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Fantastic Four"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 10,
+    "year": 1961,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/344-invisible-woman.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/344-invisible-woman.jpg"
+  },
+  {
+    "id": 345,
+    "name": "Iron Fist",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers",
+      "Défenseurs"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 55,
+    "year": 1974,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/345-iron-fist.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/345-iron-fist.jpg"
+  },
+  {
+    "id": 346,
+    "name": "Iron Man",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers",
+      "Illuminati"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 85,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/346-iron-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/346-iron-man.jpg"
+  },
+  {
+    "id": 347,
+    "name": "Iron Monger",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 63,
+    "year": 1982,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/347-iron-monger.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/347-iron-monger.jpg"
+  },
+  {
+    "id": 350,
+    "name": "Jack of Hearts",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers",
+      "Défenseurs"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 55,
+    "year": 1976,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/350-jack-of-hearts.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/350-jack-of-hearts.jpg"
+  },
+  {
+    "id": 356,
+    "name": "Jean Grey",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 80,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/356-jean-grey.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/356-jean-grey.jpg"
+  },
+  {
+    "id": 358,
+    "name": "Jennifer Kale",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 10,
+    "year": 1972,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/358-jennifer-kale.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/358-jennifer-kale.jpg"
+  },
+  {
+    "id": 361,
+    "name": "Jessica Jones",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 44,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/361-jessica-jones.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/361-jessica-jones.jpg"
+  },
+  {
+    "id": 369,
+    "name": "John Wraith",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Arme X"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 12,
+    "year": 1992,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/no-portrait.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/no-portrait.jpg"
+  },
+  {
+    "id": 371,
+    "name": "Jolt",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 12,
+    "year": 1997,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/371-jolt.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/371-jolt.jpg"
+  },
+  {
+    "id": 372,
+    "name": "Jubilee",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 8,
+    "year": 1989,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/372-jubilee.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/372-jubilee.jpg"
+  },
+  {
+    "id": 374,
+    "name": "Juggernaut",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Neutre",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 100,
+    "year": 1965,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/374-juggernaut.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/374-juggernaut.jpg"
+  },
+  {
+    "id": 375,
+    "name": "Junkpile",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Aucun"
+    ],
+    "strength": 38,
+    "year": 1993,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/375-junkpile.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/375-junkpile.jpg"
+  },
+  {
+    "id": 376,
+    "name": "Justice",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 10,
+    "year": 1975,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/376-justice.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/376-justice.jpg"
+  },
+  {
+    "id": 379,
+    "name": "Kang",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 48,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/379-kang.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/379-kang.jpg"
+  },
+  {
+    "id": 391,
+    "name": "Kingpin",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 18,
+    "year": 1967,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/391-kingpin.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/391-kingpin.jpg"
+  },
+  {
+    "id": 392,
+    "name": "Klaw",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 38,
+    "year": 1966,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/392-klaw.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/392-klaw.jpg"
+  },
+  {
+    "id": 394,
+    "name": "Kraven II",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 34,
+    "year": 1997,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/394-kraven-ii.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/394-kraven-ii.jpg"
+  },
+  {
+    "id": 395,
+    "name": "Kraven the Hunter",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 32,
+    "year": 1964,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/395-kraven-the-hunter.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/395-kraven-the-hunter.jpg"
+  },
+  {
+    "id": 400,
+    "name": "Lady Deathstrike",
+    "gender": "Féminin",
+    "species": "Machine",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 28,
+    "year": 1985,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/400-lady-deathstrike.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/400-lady-deathstrike.jpg"
+  },
+  {
+    "id": 401,
+    "name": "Leader",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 10,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/401-leader.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/401-leader.jpg"
+  },
+  {
+    "id": 403,
+    "name": "Legion",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 100,
+    "year": 1985,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/403-legion.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/403-legion.jpg"
+  },
+  {
+    "id": 412,
+    "name": "Lizard",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 51,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/412-lizard.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/412-lizard.jpg"
+  },
+  {
+    "id": 414,
+    "name": "Loki",
+    "gender": "Masculin",
+    "species": "Dieu",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 63,
+    "year": 1962,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/414-loki.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/414-loki.jpg"
+  },
+  {
+    "id": 415,
+    "name": "Longshot",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "X-Factor"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 10,
+    "year": 1985,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/415-longshot.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/415-longshot.jpg"
+  },
+  {
+    "id": 416,
+    "name": "Luke Cage",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 63,
+    "year": 1972,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/416-luke-cage.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/416-luke-cage.jpg"
+  },
+  {
+    "id": 421,
+    "name": "Mach-IV",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 36,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/421-mach-iv.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/421-mach-iv.jpg"
+  },
+  {
+    "id": 423,
+    "name": "Magneto",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blanc"
+    ],
+    "strength": 80,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/423-magneto.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/423-magneto.jpg"
+  },
+  {
+    "id": 425,
+    "name": "Magus",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Aucun"
+    ],
+    "strength": 100,
+    "year": 1984,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/425-magus.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/425-magus.jpg"
+  },
+  {
+    "id": 428,
+    "name": "Man-Thing",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Thunderbolts"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 32,
+    "year": 1971,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/428-man-thing.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/428-man-thing.jpg"
+  },
+  {
+    "id": 430,
+    "name": "Mandarin",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blanc"
+    ],
+    "strength": 28,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/430-mandarin.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/430-mandarin.jpg"
+  },
+  {
+    "id": 431,
+    "name": "Mantis",
+    "gender": "Féminin",
+    "species": "Hybride",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 8,
+    "year": 1973,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/431-mantis.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/431-mantis.jpg"
+  },
+  {
+    "id": 433,
+    "name": "Marvel Girl",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 85,
+    "year": 1981,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/433-marvel-girl.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/433-marvel-girl.jpg"
+  },
+  {
+    "id": 438,
+    "name": "Maverick",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 1995,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/438-maverick.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/438-maverick.jpg"
+  },
+  {
+    "id": 441,
+    "name": "Medusa",
+    "gender": "Féminin",
+    "species": "Inhumain",
+    "affiliation": [
+      "Fantastic Four",
+      "Inhumains"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 34,
+    "year": 1965,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/441-medusa.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/441-medusa.jpg"
+  },
+  {
+    "id": 443,
+    "name": "Mephisto",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 85,
+    "year": 1968,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/443-mephisto.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/443-mephisto.jpg"
+  },
+  {
+    "id": 452,
+    "name": "Mimic",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 67,
+    "year": 1966,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/452-mimic.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/452-mimic.jpg"
+  },
+  {
+    "id": 456,
+    "name": "Mister Fantastic",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Fantastic Four"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 10,
+    "year": 1961,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/456-mister-fantastic.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/456-mister-fantastic.jpg"
+  },
+  {
+    "id": 458,
+    "name": "Mister Knife",
+    "gender": "Masculin",
+    "species": "Alien",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 10,
+    "year": 2000,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/458-mister-knife.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/458-mister-knife.jpg"
+  },
+  {
+    "id": 460,
+    "name": "Mister Sinister",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 48,
+    "year": 1987,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/460-mister-sinister.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/460-mister-sinister.jpg"
+  },
+  {
+    "id": 462,
+    "name": "Mockingbird",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 31,
+    "year": 1971,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/462-mockingbird.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/462-mockingbird.jpg"
+  },
+  {
+    "id": 463,
+    "name": "MODOK",
+    "gender": "Masculin",
+    "species": "Machine",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 18,
+    "year": 1967,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/463-modok.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/463-modok.jpg"
+  },
+  {
+    "id": 467,
+    "name": "Molten Man",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Doré"
+    ],
+    "strength": 73,
+    "year": 1965,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/467-molten-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/467-molten-man.jpg"
+  },
+  {
+    "id": 470,
+    "name": "Moon Knight",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 36,
+    "year": 1975,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/470-moon-knight.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/470-moon-knight.jpg"
+  },
+  {
+    "id": 471,
+    "name": "Moonstone",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 67,
+    "year": 1975,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/471-moonstone.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/471-moonstone.jpg"
+  },
+  {
+    "id": 472,
+    "name": "Morlun",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 60,
+    "year": 2001,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/472-morlun.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/472-morlun.jpg"
+  },
+  {
+    "id": 474,
+    "name": "Moses Magnum",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 28,
+    "year": 1975,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/474-moses-magnum.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/474-moses-magnum.jpg"
+  },
+  {
+    "id": 475,
+    "name": "Mr Immortal",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 10,
+    "year": 1989,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/no-portrait.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/no-portrait.jpg"
+  },
+  {
+    "id": 478,
+    "name": "Multiple Man",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Factor"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 11,
+    "year": 1975,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/478-multiple-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/478-multiple-man.jpg"
+  },
+  {
+    "id": 479,
+    "name": "Mysterio",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 10,
+    "year": 1964,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/479-mysterio.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/479-mysterio.jpg"
+  },
+  {
+    "id": 480,
+    "name": "Mystique",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men",
+      "X-Factor",
+      "Confrérie des mutants"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Roux",
+      "Orange"
+    ],
+    "strength": 12,
+    "year": 1978,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/480-mystique.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/480-mystique.jpg"
+  },
+  {
+    "id": 481,
+    "name": "Namor",
+    "gender": "Masculin",
+    "species": "Atlante",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 95,
+    "year": 1939,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/481-namor.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/481-namor.jpg"
+  },
+  {
+    "id": 483,
+    "name": "Namora",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 85,
+    "year": 1947,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/483-namora.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/483-namora.jpg"
+  },
+  {
+    "id": 484,
+    "name": "Namorita",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 72,
+    "year": 1972,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/484-namorita.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/484-namorita.jpg"
+  },
+  {
+    "id": 487,
+    "name": "Nebula",
+    "gender": "Féminin",
+    "species": "Alien",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 52,
+    "year": 1985,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/487-nebula.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/487-nebula.jpg"
+  },
+  {
+    "id": 488,
+    "name": "Negasonic Teenage Warhead",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 7,
+    "year": 2001,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/488-negasonic-teenage-warhead.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/488-negasonic-teenage-warhead.jpg"
+  },
+  {
+    "id": 489,
+    "name": "Nick Fury",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun",
+      "Blanc"
+    ],
+    "strength": 11,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/489-nick-fury.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/489-nick-fury.jpg"
+  },
+  {
+    "id": 490,
+    "name": "Nightcrawler",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Indigo"
+    ],
+    "strength": 10,
+    "year": 1975,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/490-nightcrawler.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/490-nightcrawler.jpg"
+  },
+  {
+    "id": 495,
+    "name": "Northstar",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 18,
+    "year": 1979,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/495-northstar.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/495-northstar.jpg"
+  },
+  {
+    "id": 496,
+    "name": "Nova",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Défenseurs",
+      "Nova Corps"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 85,
+    "year": 1976,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/496-nova.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/496-nova.jpg"
+  },
+  {
+    "id": 497,
+    "name": "Nova",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Défenseurs"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 60,
+    "year": 1975,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/497-nova.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/497-nova.jpg"
+  },
+  {
+    "id": 498,
+    "name": "Odin",
+    "gender": "Masculin",
+    "species": "Dieu",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blanc"
+    ],
+    "strength": 83,
+    "year": 1962,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/498-odin.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/498-odin.jpg"
+  },
+  {
+    "id": 504,
+    "name": "Onslaught",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 100,
+    "year": 1996,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/504-onslaught.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/504-onslaught.jpg"
+  },
+  {
+    "id": 517,
+    "name": "Phoenix",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 100,
+    "year": 1963,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/517-phoenix.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/517-phoenix.jpg"
+  },
+  {
+    "id": 518,
+    "name": "Plantman",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Gris"
+    ],
+    "strength": 60,
+    "year": 1963,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/518-plantman.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/518-plantman.jpg"
+  },
+  {
+    "id": 523,
+    "name": "Polaris",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Factor"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Vert"
+    ],
+    "strength": 73,
+    "year": 1968,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/523-polaris.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/523-polaris.jpg"
+  },
+  {
+    "id": 527,
+    "name": "Professor X",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 8,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/527-professor-x.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/527-professor-x.jpg"
+  },
+  {
+    "id": 529,
+    "name": "Psylocke",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Violet"
+    ],
+    "strength": 33,
+    "year": 1976,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/529-psylocke.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/529-psylocke.jpg"
+  },
+  {
+    "id": 530,
+    "name": "Punisher",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 16,
+    "year": 1974,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/530-punisher.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/530-punisher.jpg"
+  },
+  {
+    "id": 531,
+    "name": "Purple Man",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Violet"
+    ],
+    "strength": 10,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/531-purple-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/531-purple-man.jpg"
+  },
+  {
+    "id": 532,
+    "name": "Pyro",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 10,
+    "year": 1981,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/532-pyro.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/532-pyro.jpg"
+  },
+  {
+    "id": 536,
+    "name": "Quicksilver",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Avengers",
+      "Inhumains"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Argenté"
+    ],
+    "strength": 28,
+    "year": 1964,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/536-quicksilver.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/536-quicksilver.jpg"
+  },
+  {
+    "id": 547,
+    "name": "Red Hulk",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Neutre",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 100,
+    "year": 1962,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/547-red-hulk.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/547-red-hulk.jpg"
+  },
+  {
+    "id": 550,
+    "name": "Red Skull",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 10,
+    "year": 1941,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/550-red-skull.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/550-red-skull.jpg"
+  },
+  {
+    "id": 556,
+    "name": "Rhino",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 80,
+    "year": 1966,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/556-rhino.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/556-rhino.jpg"
+  },
+  {
+    "id": 566,
+    "name": "Rocket Raccoon",
+    "gender": "Masculin",
+    "species": "Animal",
+    "affiliation": [
+      "Gardiens de la Galaxie"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 5,
+    "year": 1976,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/566-rocket-raccoon.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/566-rocket-raccoon.jpg"
+  },
+  {
+    "id": 567,
+    "name": "Rogue",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun",
+      "Blanc"
+    ],
+    "strength": 10,
+    "year": 1981,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/567-rogue.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/567-rogue.jpg"
+  },
+  {
+    "id": 570,
+    "name": "Sabretooth",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Confrérie des mutants",
+      "Arme X"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 48,
+    "year": 1977,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/570-sabretooth.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/570-sabretooth.jpg"
+  },
+  {
+    "id": 571,
+    "name": "Sage",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Excalibur"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 1980,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/571-sage.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/571-sage.jpg"
+  },
+  {
+    "id": 572,
+    "name": "Sandman",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Neutre",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 75,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/572-sandman.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/572-sandman.jpg"
+  },
+  {
+    "id": 577,
+    "name": "Scarlet Spider",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 53,
+    "year": 1975,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/577-scarlet-spider.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/577-scarlet-spider.jpg"
+  },
+  {
+    "id": 578,
+    "name": "Scarlet Spider II",
+    "gender": "Masculin",
+    "species": "Clone",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 55,
+    "year": 1994,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/578-scarlet-spider-ii.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/578-scarlet-spider-ii.jpg"
+  },
+  {
+    "id": 579,
+    "name": "Scarlet Witch",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 10,
+    "year": 1964,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/579-scarlet-witch.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/579-scarlet-witch.jpg"
+  },
+  {
+    "id": 580,
+    "name": "Scorpia",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 28,
+    "year": 1995,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/580-scorpia.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/580-scorpia.jpg"
+  },
+  {
+    "id": 581,
+    "name": "Scorpion",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 52,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/581-scorpion.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/581-scorpion.jpg"
+  },
+  {
+    "id": 582,
+    "name": "Sebastian Shaw",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Aucun"
+    ],
+    "strength": 85,
+    "year": 1980,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/no-portrait.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/no-portrait.jpg"
+  },
+  {
+    "id": 583,
+    "name": "Sentry",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Neutre",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 100,
+    "year": 2000,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/583-sentry.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/583-sentry.jpg"
+  },
+  {
+    "id": 586,
+    "name": "Shadowcat",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 8,
+    "year": 1980,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/586-shadowcat.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/586-shadowcat.jpg"
+  },
+  {
+    "id": 587,
+    "name": "Shang-Chi",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 12,
+    "year": 1973,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/587-shang-chi.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/587-shang-chi.jpg"
+  },
+  {
+    "id": 588,
+    "name": "Shatterstar",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Force"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 48,
+    "year": 1991,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/588-shatterstar.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/588-shatterstar.jpg"
+  },
+  {
+    "id": 589,
+    "name": "She-Hulk",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Vert"
+    ],
+    "strength": 100,
+    "year": 1980,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/589-she-hulk.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/589-she-hulk.jpg"
+  },
+  {
+    "id": 591,
+    "name": "Shocker",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 10,
+    "year": 1967,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/591-shocker.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/591-shocker.jpg"
+  },
+  {
+    "id": 594,
+    "name": "Sif",
+    "gender": "Féminin",
+    "species": "Dieu",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 90,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/594-sif.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/594-sif.jpg"
+  },
+  {
+    "id": 595,
+    "name": "Silk",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 48,
+    "year": 2014,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/595-silk.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/595-silk.jpg"
+  },
+  {
+    "id": 598,
+    "name": "Silver Surfer",
+    "gender": "Masculin",
+    "species": "Alien",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 100,
+    "year": 1966,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/598-silver-surfer.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/598-silver-surfer.jpg"
+  },
+  {
+    "id": 599,
+    "name": "Silverclaw",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 28,
+    "year": 1998,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/599-silverclaw.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/599-silverclaw.jpg"
+  },
+  {
+    "id": 604,
+    "name": "Siryn",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Factor"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blond vénitien"
+    ],
+    "strength": 8,
+    "year": 1981,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/604-siryn.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/604-siryn.jpg"
+  },
+  {
+    "id": 605,
+    "name": "Skaar",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 85,
+    "year": 2007,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/605-skaar.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/605-skaar.jpg"
+  },
+  {
+    "id": 607,
+    "name": "Snowbird",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 32,
+    "year": 1979,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/607-snowbird.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/607-snowbird.jpg"
+  },
+  {
+    "id": 618,
+    "name": "Spider-Girl",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 38,
+    "year": 1998,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/618-spider-girl.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/618-spider-girl.jpg"
+  },
+  {
+    "id": 619,
+    "name": "Spider-Gwen",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 55,
+    "year": 2014,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/619-spider-gwen.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/619-spider-gwen.jpg"
+  },
+  {
+    "id": 620,
+    "name": "Spider-Man",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 55,
+    "year": 1962,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/620-spider-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/620-spider-man.jpg"
+  },
+  {
+    "id": 623,
+    "name": "Spider-Woman",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 42,
+    "year": 1977,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/623-spider-woman.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/623-spider-woman.jpg"
+  },
+  {
+    "id": 625,
+    "name": "Spider-Woman III",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 48,
+    "year": 1998,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/625-spider-woman-iii.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/625-spider-woman-iii.jpg"
+  },
+  {
+    "id": 628,
+    "name": "Spyke",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Morlocks"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 12,
+    "year": 2000,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/628-spyke.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/628-spyke.jpg"
+  },
+  {
+    "id": 630,
+    "name": "Star-Lord",
+    "gender": "Masculin",
+    "species": "Hybride",
+    "affiliation": [
+      "Gardiens de la Galaxie"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 20,
+    "year": 1976,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/630-star-lord.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/630-star-lord.jpg"
+  },
+  {
+    "id": 638,
+    "name": "Storm",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blanc"
+    ],
+    "strength": 10,
+    "year": 1975,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/638-storm.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/638-storm.jpg"
+  },
+  {
+    "id": 640,
+    "name": "Sunspot",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 63,
+    "year": 1982,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/640-sunspot.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/640-sunspot.jpg"
+  },
+  {
+    "id": 646,
+    "name": "Swarm",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Sinister Six"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 18,
+    "year": 1977,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/646-swarm.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/646-swarm.jpg"
+  },
+  {
+    "id": 648,
+    "name": "Synch",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 67,
+    "year": 1994,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/648-synch.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/648-synch.jpg"
+  },
+  {
+    "id": 653,
+    "name": "Taskmaster",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 12,
+    "year": 1980,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/653-taskmaster.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/653-taskmaster.jpg"
+  },
+  {
+    "id": 654,
+    "name": "Tempest",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 10,
+    "year": 2001,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/654-tempest.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/654-tempest.jpg"
+  },
+  {
+    "id": 655,
+    "name": "Thanos",
+    "gender": "Masculin",
+    "species": "Dieu",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 100,
+    "year": 1973,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/655-thanos.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/655-thanos.jpg"
+  },
+  {
+    "id": 658,
+    "name": "Thing",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Fantastic Four"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 84,
+    "year": 1961,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/658-thing.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/658-thing.jpg"
+  },
+  {
+    "id": 659,
+    "name": "Thor",
+    "gender": "Masculin",
+    "species": "Dieu",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 100,
+    "year": 1962,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/659-thor.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/659-thor.jpg"
+  },
+  {
+    "id": 661,
+    "name": "Thunderbird",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 32,
+    "year": 1975,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/661-thunderbird.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/661-thunderbird.jpg"
+  },
+  {
+    "id": 665,
+    "name": "Thundra",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 81,
+    "year": 1972,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/665-thundra.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/665-thundra.jpg"
+  },
+  {
+    "id": 666,
+    "name": "Tiger Shark",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Maîtres du Mal"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 72,
+    "year": 1968,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/666-tiger-shark.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/666-tiger-shark.jpg"
+  },
+  {
+    "id": 667,
+    "name": "Tigra",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Auburn"
+    ],
+    "strength": 32,
+    "year": 1972,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/667-tigra.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/667-tigra.jpg"
+  },
+  {
+    "id": 668,
+    "name": "Tinkerer",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blanc"
+    ],
+    "strength": 10,
+    "year": 1963,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/668-tinkerer.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/668-tinkerer.jpg"
+  },
+  {
+    "id": 670,
+    "name": "Toad",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Neutre",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 34,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/670-toad.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/670-toad.jpg"
+  },
+  {
+    "id": 671,
+    "name": "Toxin",
+    "gender": "Masculin",
+    "species": "Symbiote",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 73,
+    "year": 2004,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/671-toxin.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/671-toxin.jpg"
+  },
+  {
+    "id": 677,
+    "name": "Triton",
+    "gender": "Masculin",
+    "species": "Inhumain",
+    "affiliation": [
+      "Inhumains"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 63,
+    "year": 1965,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/677-triton.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/677-triton.jpg"
+  },
+  {
+    "id": 680,
+    "name": "Ultron",
+    "gender": "Masculin",
+    "species": "Machine",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Aucun"
+    ],
+    "strength": 83,
+    "year": 1968,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/680-ultron.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/680-ultron.jpg"
+  },
+  {
+    "id": 685,
+    "name": "Vanisher",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 10,
+    "year": 1963,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/685-vanisher.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/685-vanisher.jpg"
+  },
+  {
+    "id": 687,
+    "name": "Venom",
+    "gender": "Masculin",
+    "species": "Symbiote",
+    "affiliation": [
+      "Sinister Six"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Blond vénitien"
+    ],
+    "strength": 57,
+    "year": 1988,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/687-venom.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/687-venom.jpg"
+  },
+  {
+    "id": 688,
+    "name": "Venom II",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 57,
+    "year": 2005,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/688-venom-ii.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/688-venom-ii.jpg"
+  },
+  {
+    "id": 689,
+    "name": "Venom III",
+    "gender": "Masculin",
+    "species": "Symbiote",
+    "affiliation": [
+      "Thunderbolts"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 73,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/689-venom-iii.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/689-venom-iii.jpg"
+  },
+  {
+    "id": 693,
+    "name": "Vindicator",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Alpha Flight"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Roux"
+    ],
+    "strength": 63,
+    "year": 1980,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/693-vindicator.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/693-vindicator.jpg"
+  },
+  {
+    "id": 697,
+    "name": "Vision",
+    "gender": "Masculin",
+    "species": "Machine",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 72,
+    "year": 1968,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/697-vision.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/697-vision.jpg"
+  },
+  {
+    "id": 701,
+    "name": "Vulture",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Chauve"
+    ],
+    "strength": 22,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/701-vulture.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/701-vulture.jpg"
+  },
+  {
+    "id": 702,
+    "name": "Walrus",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Vilain",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 28,
+    "year": 1984,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/702-walrus.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/702-walrus.jpg"
+  },
+  {
+    "id": 703,
+    "name": "War Machine",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 80,
+    "year": 1979,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/703-war-machine.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/703-war-machine.jpg"
+  },
+  {
+    "id": 705,
+    "name": "Warlock",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 36,
+    "year": 1967,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/705-warlock.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/705-warlock.jpg"
+  },
+  {
+    "id": 707,
+    "name": "Warpath",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 72,
+    "year": 1984,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/707-warpath.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/707-warpath.jpg"
+  },
+  {
+    "id": 708,
+    "name": "Wasp",
+    "gender": "Féminin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Auburn"
+    ],
+    "strength": 17,
+    "year": 1963,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/708-wasp.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/708-wasp.jpg"
+  },
+  {
+    "id": 709,
+    "name": "Watcher",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Fantastic Four"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Aucun"
+    ],
+    "strength": 80,
+    "year": 1963,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/709-watcher.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/709-watcher.jpg"
+  },
+  {
+    "id": 714,
+    "name": "Winter Soldier",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 32,
+    "year": 2005,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/714-winter-soldier.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/714-winter-soldier.jpg"
+  },
+  {
+    "id": 716,
+    "name": "Wolfsbane",
+    "gender": "Féminin",
+    "species": "Inconnue",
+    "affiliation": [
+      "X-Factor"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Auburn"
+    ],
+    "strength": 16,
+    "year": 1982,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/716-wolfsbane.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/716-wolfsbane.jpg"
+  },
+  {
+    "id": 717,
+    "name": "Wolverine",
+    "gender": "Masculin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 32,
+    "year": 1974,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/717-wolverine.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/717-wolverine.jpg"
+  },
+  {
+    "id": 719,
+    "name": "Wonder Man",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 100,
+    "year": 1964,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/719-wonder-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/719-wonder-man.jpg"
+  },
+  {
+    "id": 723,
+    "name": "X-23",
+    "gender": "Féminin",
+    "species": "Mutant",
+    "affiliation": [
+      "X-Men"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Noir"
+    ],
+    "strength": 24,
+    "year": 2004,
+    "popular": true,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/723-x-23.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/723-x-23.jpg"
+  },
+  {
+    "id": 724,
+    "name": "X-Man",
+    "gender": "Masculin",
+    "species": "Inconnue",
+    "affiliation": [
+      "Aucune"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Brun"
+    ],
+    "strength": 53,
+    "year": 1995,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/724-x-man.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/724-x-man.jpg"
+  },
+  {
+    "id": 726,
+    "name": "Yellowjacket",
+    "gender": "Masculin",
+    "species": "Humain",
+    "affiliation": [
+      "Avengers",
+      "Défenseurs"
+    ],
+    "alignment": "Héros",
+    "hair": [
+      "Blond"
+    ],
+    "strength": 10,
+    "year": 1968,
+    "popular": false,
+    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/726-yellowjacket.jpg",
+    "thumb": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/726-yellowjacket.jpg"
+  }
+]

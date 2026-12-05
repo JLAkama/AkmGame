@@ -1,75 +1,72 @@
 // ===== Données des personnages =====
-// [nom, genre, espèce, affiliations[], origines[], alignement, lieux[], année 1ère apparition (comics), couleur]
-const RAW = [
-  ["Spider-Man", "Masculin", "Humain", ["Avengers"], ["Science"], "Héros", ["New York"], 1962, "#d21f2b"],
-  ["Iron Man", "Masculin", "Humain", ["Avengers"], ["Technologie"], "Héros", ["New York"], 1963, "#b8860b"],
-  ["Captain America", "Masculin", "Humain", ["Avengers"], ["Science"], "Héros", ["New York"], 1941, "#1f4fa8"],
-  ["Thor", "Masculin", "Dieu", ["Avengers"], ["Divin"], "Héros", ["Asgard"], 1962, "#5b7fbf"],
-  ["Hulk", "Masculin", "Humain", ["Avengers"], ["Science"], "Héros", ["USA"], 1962, "#3c8d2f"],
-  ["Black Widow", "Féminin", "Humain", ["Avengers", "S.H.I.E.L.D."], ["Entraînement"], "Héros", ["Russie"], 1964, "#222"],
-  ["Hawkeye", "Masculin", "Humain", ["Avengers", "S.H.I.E.L.D."], ["Entraînement"], "Héros", ["USA"], 1964, "#5d2a8a"],
-  ["Black Panther", "Masculin", "Humain", ["Avengers"], ["Magie", "Technologie"], "Héros", ["Wakanda"], 1966, "#3a2a5a"],
-  ["Doctor Strange", "Masculin", "Humain", ["Défenseurs"], ["Magie"], "Héros", ["New York"], 1963, "#8e1b2b"],
-  ["Scarlet Witch", "Féminin", "Humain", ["Avengers"], ["Magie"], "Héros", ["Europe"], 1964, "#a3122b"],
-  ["Vision", "Masculin", "Androïde", ["Avengers"], ["Technologie"], "Héros", ["USA"], 1968, "#7a8c2a"],
-  ["Ant-Man", "Masculin", "Humain", ["Avengers"], ["Science"], "Héros", ["USA"], 1979, "#9b1c1c"],
-  ["Wasp", "Féminin", "Humain", ["Avengers"], ["Science"], "Héros", ["USA"], 1963, "#c79a12"],
-  ["Captain Marvel", "Féminin", "Hybride", ["Avengers"], ["Cosmique"], "Héros", ["USA", "Espace"], 1968, "#1f3f8f"],
-  ["Falcon", "Masculin", "Humain", ["Avengers"], ["Technologie"], "Héros", ["New York"], 1969, "#8c1c2a"],
-  ["Winter Soldier", "Masculin", "Humain", ["Avengers", "Hydra"], ["Science", "Technologie"], "Anti-héros", ["USA", "Russie"], 1941, "#44515e"],
-  ["She-Hulk", "Féminin", "Humain", ["Avengers"], ["Science"], "Héros", ["USA"], 1980, "#4fa83d"],
-  ["Shang-Chi", "Masculin", "Humain", ["Avengers"], ["Entraînement"], "Héros", ["Chine"], 1973, "#b02020"],
-  ["Ms. Marvel", "Féminin", "Inhumain", ["Avengers"], ["Terrigenèse"], "Héros", ["USA"], 2013, "#2a4fa0"],
-  ["Moon Knight", "Masculin", "Humain", ["Solo"], ["Divin"], "Héros", ["New York"], 1975, "#8f96a8"],
-  ["Nick Fury", "Masculin", "Humain", ["S.H.I.E.L.D."], ["Entraînement"], "Héros", ["USA"], 1963, "#30333d"],
-  ["Wolverine", "Masculin", "Mutant", ["X-Men"], ["Mutation", "Science"], "Héros", ["Canada"], 1974, "#d1a316"],
-  ["Cyclope", "Masculin", "Mutant", ["X-Men"], ["Mutation"], "Héros", ["USA"], 1963, "#1e4c9a"],
-  ["Jean Grey", "Féminin", "Mutant", ["X-Men"], ["Mutation", "Cosmique"], "Héros", ["USA"], 1963, "#2d8a3a"],
-  ["Tornade", "Féminin", "Mutant", ["X-Men"], ["Mutation"], "Héros", ["Kenya"], 1975, "#6b6f80"],
-  ["Professeur X", "Masculin", "Mutant", ["X-Men"], ["Mutation"], "Héros", ["USA"], 1963, "#3d3d6b"],
-  ["Malicia", "Féminin", "Mutant", ["X-Men"], ["Mutation"], "Héros", ["USA"], 1981, "#2c7a3e"],
-  ["Gambit", "Masculin", "Mutant", ["X-Men"], ["Mutation"], "Héros", ["USA"], 1990, "#7a2a5c"],
-  ["Magneto", "Masculin", "Mutant", ["Confrérie"], ["Mutation"], "Vilain", ["Europe"], 1963, "#8a1a6a"],
-  ["Mystique", "Féminin", "Mutant", ["Confrérie"], ["Mutation"], "Vilain", ["USA"], 1978, "#1f5fa8"],
-  ["Deadpool", "Masculin", "Humain", ["X-Force"], ["Science"], "Anti-héros", ["Canada"], 1991, "#a01020"],
-  ["Loki", "Masculin", "Dieu", ["Solo"], ["Magie", "Divin"], "Vilain", ["Asgard"], 1962, "#2a7a3a"],
-  ["Hela", "Féminin", "Dieu", ["Solo"], ["Magie", "Divin"], "Vilain", ["Asgard"], 1964, "#1d3a24"],
-  ["Thanos", "Masculin", "Éternel", ["Ordre Noir"], ["Cosmique"], "Vilain", ["Espace"], 1973, "#6b3fa0"],
-  ["Star-Lord", "Masculin", "Hybride", ["Gardiens de la Galaxie"], ["Technologie"], "Héros", ["Espace"], 1976, "#8a3a1a"],
-  ["Gamora", "Féminin", "Alien", ["Gardiens de la Galaxie"], ["Entraînement"], "Héros", ["Espace"], 1975, "#2f8a4a"],
-  ["Groot", "Masculin", "Alien", ["Gardiens de la Galaxie"], ["Biologie"], "Héros", ["Espace"], 1960, "#6b4a2a"],
-  ["Rocket Raccoon", "Masculin", "Animal", ["Gardiens de la Galaxie"], ["Science"], "Héros", ["Espace"], 1976, "#8a6a3a"],
-  ["Drax", "Masculin", "Alien", ["Gardiens de la Galaxie"], ["Cosmique"], "Héros", ["Espace"], 1973, "#3a6a6a"],
-  ["Silver Surfer", "Masculin", "Alien", ["Solo"], ["Cosmique"], "Héros", ["Espace"], 1966, "#8f9aa8"],
-  ["Daredevil", "Masculin", "Humain", ["Défenseurs"], ["Science", "Entraînement"], "Héros", ["New York"], 1964, "#9a1010"],
-  ["Luke Cage", "Masculin", "Humain", ["Défenseurs"], ["Science"], "Héros", ["New York"], 1972, "#c9a21a"],
-  ["Jessica Jones", "Féminin", "Humain", ["Défenseurs"], ["Science"], "Héros", ["New York"], 2001, "#4a4a6a"],
-  ["Punisher", "Masculin", "Humain", ["Solo"], ["Entraînement"], "Anti-héros", ["New York"], 1974, "#1a1a1a"],
-  ["Venom", "Masculin", "Symbiote", ["Solo"], ["Symbiote"], "Anti-héros", ["New York"], 1988, "#111"],
-  ["Green Goblin", "Masculin", "Humain", ["Sinister Six"], ["Science"], "Vilain", ["New York"], 1964, "#3a7a2a"],
-  ["Doctor Doom", "Masculin", "Humain", ["Solo"], ["Magie", "Technologie"], "Vilain", ["Latvérie"], 1962, "#3d5a3a"],
-  ["Mister Fantastic", "Masculin", "Humain", ["Fantastic Four"], ["Cosmique"], "Héros", ["New York"], 1961, "#2a5ab0"],
-  ["Invisible Woman", "Féminin", "Humain", ["Fantastic Four"], ["Cosmique"], "Héros", ["New York"], 1961, "#3a6ac0"],
-  ["Human Torch", "Masculin", "Humain", ["Fantastic Four"], ["Cosmique"], "Héros", ["New York"], 1961, "#e0661a"],
-  ["La Chose", "Masculin", "Humain", ["Fantastic Four"], ["Cosmique"], "Héros", ["New York"], 1961, "#c4641a"],
-  ["Ultron", "Masculin", "Androïde", ["Solo"], ["Technologie"], "Vilain", ["USA"], 1968, "#7a7f8a"],
-  ["Red Skull", "Masculin", "Humain", ["Hydra"], ["Science"], "Vilain", ["Europe"], 1941, "#a01818"],
-  ["Kang", "Masculin", "Humain", ["Solo"], ["Technologie"], "Vilain", ["Futur"], 1964, "#5a2a8a"],
-];
+// Elles viennent de notre API Flask (/api/personnages), qui lit bd/personnages.json.
+// Ce fichier est généré par generer_personnages.py à partir de la SuperHero API.
+const URL_PERSONNAGES = "/api/personnages";
+let CHARACTERS = [];
 
-const CHARACTERS = RAW.map(([name, gender, species, affiliation, origin, alignment, place, year, color]) =>
-  ({ name, gender, species, affiliation, origin, alignment, place, year, color }));
 
 // ===== Utilitaires =====
 const $ = (id) => document.getElementById(id);
 const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const initials = (name) => name.replace(/[^A-Za-zÀ-ÿ\s-]/g, "").split(/[\s-]+/).filter(Boolean).map(w => w[0]).join("").slice(0, 2).toUpperCase();
-const todayKey = (offset = 0) => {
-  const d = new Date(); d.setDate(d.getDate() + offset);
-  return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
-};
 function hash(str) { let h = 2166136261; for (const c of str) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
-const dailyCharacter = (offset = 0) => CHARACTERS[hash("marveldle-" + todayKey(offset)) % CHARACTERS.length];
+
+// ===== Le jour (heure de Paris) =====
+// Tout le monde change de personnage à minuit heure de Paris,
+// quel que soit le fuseau horaire de l'ordinateur du joueur.
+const FUSEAU = "Europe/Paris";
+const JOUR_MS = 24 * 60 * 60 * 1000;
+
+// Date de Paris au format "2026-12-05" (offset = -1 pour hier)
+const todayKey = (offset = 0) =>
+  new Intl.DateTimeFormat("en-CA", { timeZone: FUSEAU, year: "numeric", month: "2-digit", day: "2-digit" })
+    .format(new Date(Date.now() + offset * JOUR_MS));
+
+// Numéro du jour (1 de plus chaque jour)
+const dayNumber = (key) => Math.round(Date.parse(key + "T00:00:00Z") / JOUR_MS);
+
+// Secondes restantes avant minuit à Paris
+function secondsUntilMidnight() {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: FUSEAU, hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23",
+  }).formatToParts(new Date());
+  const get = (type) => Number(parts.find(p => p.type === type).value);
+  return 24 * 3600 - (get("hour") * 3600 + get("minute") * 60 + get("second"));
+}
+
+// ===== Personnage du jour =====
+// Le personnage mystère est toujours un personnage connu ("popular" dans le JSON)
+const mysteryPool = () => CHARACTERS.filter(c => c.popular);
+
+// Générateur pseudo-aléatoire avec graine : il donne toujours la même suite de nombres
+function seededRandom(seed) {
+  return () => {
+    seed = (seed + 0x6D2B79F5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+// On mélange les personnages connus UNE fois, toujours de la même façon,
+// puis on avance d'une case par jour : aucun personnage ne revient
+// avant que tous les autres soient passés.
+let dailyOrder = null;
+function getDailyOrder() {
+  if (!dailyOrder) {
+    const random = seededRandom(hash("marveldle"));
+    dailyOrder = [...mysteryPool()];
+    for (let i = dailyOrder.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1));
+      [dailyOrder[i], dailyOrder[j]] = [dailyOrder[j], dailyOrder[i]];
+    }
+  }
+  return dailyOrder;
+}
+const dailyCharacter = (offset = 0) => {
+  const order = getDailyOrder();
+  return order[dayNumber(todayKey(offset)) % order.length];
+};
 
 const store = {
   get(k, def) { try { const v = localStorage.getItem("marveldle:" + k); return v ? JSON.parse(v) : def; } catch { return def; } },
@@ -78,7 +75,7 @@ const store = {
 
 // ===== État =====
 let mode = "daily";
-let target = dailyCharacter();
+let target = null; // choisi une fois les personnages chargés
 let guesses = [];
 let won = false;
 
@@ -90,8 +87,20 @@ function compareList(a, b) {
   return A.some(x => B.includes(x)) ? "partial" : "wrong";
 }
 
-function avatarHTML(c) {
-  return `<div class="avatar" style="background:linear-gradient(135deg, ${c.color}, #000)">${initials(c.name)}</div>`;
+// Case avec flèche : ▲ si la valeur cherchée est plus grande, ▼ si plus petite
+function arrowCell(value, targetValue) {
+  return {
+    cls: value === targetValue ? "correct" : `wrong arrow ${value < targetValue ? "up" : "down"}`,
+    html: value,
+  };
+}
+
+// Image du personnage (si l'image ne charge pas, on affiche ses initiales)
+function avatarHTML(c, small = false) {
+  const src = small ? c.thumb : c.image;
+  return `<div class="avatar" data-initials="${initials(c.name)}">
+    <img src="${src}" alt="" loading="lazy" onerror="this.parentNode.textContent = this.parentNode.dataset.initials">
+  </div>`;
 }
 
 function renderRow(c, animate = true) {
@@ -102,13 +111,10 @@ function renderRow(c, animate = true) {
     { cls: compareList(c.gender, target.gender), html: c.gender },
     { cls: compareList(c.species, target.species), html: c.species },
     { cls: compareList(c.affiliation, target.affiliation), html: c.affiliation.join(", ") },
-    { cls: compareList(c.origin, target.origin), html: c.origin.join(", ") },
     { cls: compareList(c.alignment, target.alignment), html: c.alignment },
-    { cls: compareList(c.place, target.place), html: c.place.join(", ") },
-    {
-      cls: c.year === target.year ? "correct" : `wrong arrow ${c.year < target.year ? "up" : "down"}`,
-      html: c.year,
-    },
+    { cls: compareList(c.hair, target.hair), html: c.hair.join(", ") },
+    arrowCell(c.strength, target.strength),
+    arrowCell(c.year, target.year),
   ];
   cells.forEach((cell, i) => {
     const div = document.createElement("div");
@@ -202,7 +208,8 @@ function setMode(m) {
     }
   } else {
     let next;
-    do { next = CHARACTERS[Math.floor(Math.random() * CHARACTERS.length)]; } while (next === target);
+    const pool = mysteryPool();
+    do { next = pool[Math.floor(Math.random() * pool.length)]; } while (next === target);
     target = next;
     $("intro-text").textContent = "Trouve le personnage mystère !";
     $("mode-label").textContent = "mode Infini";
@@ -227,7 +234,7 @@ function updateSuggestions() {
   if (!matches.length) return closeSuggestions();
   matches.forEach(c => {
     const li = document.createElement("li");
-    li.innerHTML = avatarHTML(c) + c.name;
+    li.innerHTML = avatarHTML(c, true) + c.name;
     li.dataset.name = c.name;
     li.addEventListener("mousedown", (e) => { e.preventDefault(); submitGuess(c.name); });
     list.appendChild(li);
@@ -259,5 +266,41 @@ document.querySelectorAll(".mode").forEach(b => b.addEventListener("click", () =
 $("btn-replay").addEventListener("click", () => setMode("endless"));
 
 // ===== Initialisation =====
-$("yesterday").textContent = dailyCharacter(-1).name;
-setMode("daily");
+// fetch() est asynchrone : on attend d'avoir les personnages avant de lancer le jeu.
+async function demarrer() {
+  try {
+    const reponse = await fetch(URL_PERSONNAGES);
+    if (!reponse.ok) throw new Error(`Erreur HTTP ${reponse.status}`);
+    CHARACTERS = await reponse.json();
+  } catch (erreur) {
+    console.error("Impossible de charger les personnages :", erreur);
+    $("intro-text").textContent = "Impossible de charger les personnages 😢";
+    $("guess-input").disabled = true;
+    return;
+  }
+  $("yesterday").textContent = dailyCharacter(-1).name;
+  setMode("daily");
+  startCountdown();
+}
+
+// ===== Minuit : compte à rebours + nouveau personnage =====
+function startCountdown() {
+  let currentDay = todayKey();
+  const pad = (n) => String(n).padStart(2, "0");
+
+  const tick = () => {
+    // Nouveau jour ? (page restée ouverte pendant minuit)
+    if (todayKey() !== currentDay) {
+      currentDay = todayKey();
+      $("yesterday").textContent = dailyCharacter(-1).name;
+      if (mode === "daily") setMode("daily"); // charge le nouveau personnage
+    }
+    const s = secondsUntilMidnight();
+    $("countdown").textContent = `${pad(Math.floor(s / 3600))}:${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}`;
+  };
+
+  tick();
+  setInterval(tick, 1000);
+}
+
+demarrer();
